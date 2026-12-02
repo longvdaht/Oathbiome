@@ -460,6 +460,7 @@
         },
         "expert_3XGnLW": {
           "type": "expert",
+          "disabled": true,
           "settings": {
             "title": "Professor Jack Gilbert",
             "infor": "<p>Chief Scientist<br/><a href=\"https://www.linkedin.com/in/drjackagilbert/\" target=\"_blank\" title=\"https://www.linkedin.com/in/drjackagilbert/\">LinkedIn</a></p>",
