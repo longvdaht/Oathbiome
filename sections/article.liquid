@@ -39,7 +39,7 @@
 >
   <div class="article__hero text-center">
     <div class="wrapper">
-      <h2 class="article__title h2">{{ article.title }}</h2>
+      <h2 class="article__title h3">{{ article.title }}</h3>
 
       {%- if show_date or show_author -%}
         <p class="article__meta">
@@ -59,7 +59,7 @@
         <div class="article__image {{ section.settings.height }} {{ section.settings.mobile_height }}">
           {%- render 'image-hero',
             image: article.image,
-            sizes: '(min-width: 750px) 50vw, calc(100vw - 32px)',
+            sizes: '(min-width: 750px) 50vw, calc(100vw - 24px)',
             desktop_height: section.settings.height,
             mobile_height: section.settings.mobile_height,
             show_backfill: false
