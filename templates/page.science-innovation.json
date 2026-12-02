@@ -461,24 +461,15 @@
         "expert_E6nFnc": {
           "type": "expert",
           "settings": {
-            "title": "Paul Stamets",
-            "infor": "<p>Founder Fungi Perfecti, MycoMedica (advisor)<br/><a href=\"https://www.linkedin.com/in/paul-stamets-14272910/\" target=\"_blank\" title=\"https://www.linkedin.com/in/paul-stamets-14272910/\">LinkedIn</a></p>",
+            "title": "Rodrigo Oliveira",
+            "infor": "<p>President, Americas</p><p><br/></p>",
             "image": "shopify://shop_images/Paul.jpg"
-          }
-        },
-        "expert_XTqewq": {
-          "type": "expert",
-          "settings": {
-            "title": "Mark Stevenson",
-            "infor": "<p>Founder CUR8 (advisor)<br/><a href=\"https://www.linkedin.com/in/mark-stevenson-448334/\" target=\"_blank\" title=\"https://www.linkedin.com/in/mark-stevenson-448334/\">LinkedIn</a></p>",
-            "image": "shopify://shop_images/Mark-stevenson.jpg"
           }
         }
       },
       "block_order": [
         "expert_MgdjWB",
-        "expert_E6nFnc",
-        "expert_XTqewq"
+        "expert_E6nFnc"
       ],
       "name": "Expert gallery",
       "settings": {
