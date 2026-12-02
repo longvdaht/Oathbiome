@@ -450,6 +450,13 @@
     "section_expert_gallery_7pdHTa": {
       "type": "section-expert-gallery",
       "blocks": {
+        "expert_wByctb": {
+          "type": "expert",
+          "settings": {
+            "title": "Steven Vandenabeele",
+            "infor": "<p>Chief Technology Officer</p><p>LinkedIn</p>"
+          }
+        },
         "expert_Yarcei": {
           "type": "expert",
           "settings": {
@@ -469,6 +476,7 @@
         },
         "expert_KqdWB9": {
           "type": "expert",
+          "disabled": true,
           "settings": {
             "title": "Professor Thomas Crowther",
             "infor": "<p>Principal Ecologist<br/><a href=\"https://www.linkedin.com/in/crowther-thomas-ecology/\" target=\"_blank\" title=\"https://www.linkedin.com/in/crowther-thomas-ecology/\">LinkedIn</a></p>",
@@ -517,6 +525,7 @@
         }
       },
       "block_order": [
+        "expert_wByctb",
         "expert_Yarcei",
         "expert_3XGnLW",
         "expert_KqdWB9",
