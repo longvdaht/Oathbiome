@@ -14,18 +14,35 @@
       "blocks": {
         "related-products": {
           "type": "related",
-          "settings": {}
+          "settings": {
+            "title": "Related products",
+            "product_list": []
+          }
         },
         "recent-articles": {
           "type": "recent",
-          "settings": {}
+          "settings": {
+            "title": "Recent articles"
+          }
         }
       },
       "block_order": [
         "related-products",
         "recent-articles"
       ],
-      "settings": {}
+      "settings": {
+        "show_image": true,
+        "show_date": false,
+        "show_author": false,
+        "tags": false,
+        "show_sharing": true,
+        "arrows": false,
+        "height": "four-fifty-height-hero",
+        "mobile_height": "four-fifty-height-hero--mobile",
+        "color_scheme": "",
+        "padding_top": 0,
+        "padding_bottom": 50
+      }
     }
   },
   "order": [
