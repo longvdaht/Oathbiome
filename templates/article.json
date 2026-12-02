@@ -18,17 +18,10 @@
             "title": "Related products",
             "product_list": []
           }
-        },
-        "recent-articles": {
-          "type": "recent",
-          "settings": {
-            "title": "Recent articles"
-          }
         }
       },
       "block_order": [
-        "related-products",
-        "recent-articles"
+        "related-products"
       ],
       "settings": {
         "show_image": true,
