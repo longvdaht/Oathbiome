@@ -31,6 +31,22 @@
   {%- endunless -%}
 {%- endcapture -%}
 
+<style>
+  .article-single .article__wrapper,
+  .article-single .grid,
+  .article-single .article--single,
+  .article-single .article__content__wrapper,
+  .article-single .article__content {
+    max-width: 1100px !important;
+    width: 100% !important;
+    margin-left: auto !important;
+    margin-right: auto !important;
+  }
+  .article-single .grid--1 {
+    grid-template-columns: 1fr !important;
+  }
+</style>
+
 <section
   class="article-single section-padding {{ color_scheme }}"
   data-section-id="{{ section.id }}"
