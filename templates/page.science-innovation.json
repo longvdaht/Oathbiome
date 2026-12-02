@@ -447,6 +447,48 @@
         "mobile_padding_bottom": 0
       }
     },
+    "section_expert_gallery_Lwdb8r": {
+      "type": "section-expert-gallery",
+      "blocks": {
+        "expert_MgdjWB": {
+          "type": "expert",
+          "settings": {
+            "title": "Jens Hartmann",
+            "infor": "<p>Chief Executive Officer</p><p>https://www.linkedin.com/in/jens-hartmann-271a67/<br/></p>",
+            "image": "shopify://shop_images/Jens_headshot_SQUARE.png"
+          }
+        },
+        "expert_E6nFnc": {
+          "type": "expert",
+          "settings": {
+            "title": "Paul Stamets",
+            "infor": "<p>Founder Fungi Perfecti, MycoMedica (advisor)<br/><a href=\"https://www.linkedin.com/in/paul-stamets-14272910/\" target=\"_blank\" title=\"https://www.linkedin.com/in/paul-stamets-14272910/\">LinkedIn</a></p>",
+            "image": "shopify://shop_images/Paul.jpg"
+          }
+        },
+        "expert_XTqewq": {
+          "type": "expert",
+          "settings": {
+            "title": "Mark Stevenson",
+            "infor": "<p>Founder CUR8 (advisor)<br/><a href=\"https://www.linkedin.com/in/mark-stevenson-448334/\" target=\"_blank\" title=\"https://www.linkedin.com/in/mark-stevenson-448334/\">LinkedIn</a></p>",
+            "image": "shopify://shop_images/Mark-stevenson.jpg"
+          }
+        }
+      },
+      "block_order": [
+        "expert_MgdjWB",
+        "expert_E6nFnc",
+        "expert_XTqewq"
+      ],
+      "name": "Expert gallery",
+      "settings": {
+        "color_scheme": "",
+        "full_width_layout": false,
+        "heading": "Climate Innovation",
+        "padding_top": 16,
+        "padding_bottom": 68
+      }
+    },
     "section_expert_gallery_7pdHTa": {
       "type": "section-expert-gallery",
       "blocks": {
@@ -686,14 +728,6 @@
             "image": "shopify://shop_images/Dr-Virginie-Boreux.jpg"
           }
         },
-        "expert_839xMa": {
-          "type": "expert",
-          "settings": {
-            "title": "Dr. Rodrigo Saraiva",
-            "infor": "<p>VP, Business Development, Field Science, Regulatory LATAM<br/><a href=\"https://www.linkedin.com/in/rodrigomoreirasaraiva/\" target=\"_blank\" title=\"https://www.linkedin.com/in/rodrigomoreirasaraiva/\">LinkedIn</a></p>",
-            "image": "shopify://shop_images/Dr-Rodrigo-Saraiva.jpg"
-          }
-        },
         "expert_h6dJxC": {
           "type": "expert",
           "settings": {
@@ -706,7 +740,6 @@
       "block_order": [
         "expert_nqTjpq",
         "expert_xJGzfX",
-        "expert_839xMa",
         "expert_h6dJxC"
       ],
       "name": "Expert gallery",
@@ -718,10 +751,10 @@
         "padding_bottom": 68
       }
     },
-    "section_expert_gallery_Lwdb8r": {
+    "section_expert_gallery_UhwDxM": {
       "type": "section-expert-gallery",
       "blocks": {
-        "expert_MgdjWB": {
+        "expert_87g94H": {
           "type": "expert",
           "settings": {
             "title": "Paul Hawken",
@@ -729,7 +762,7 @@
             "image": "shopify://shop_images/Paul-Hawkwn.jpg"
           }
         },
-        "expert_E6nFnc": {
+        "expert_gCQPYX": {
           "type": "expert",
           "settings": {
             "title": "Paul Stamets",
@@ -737,7 +770,7 @@
             "image": "shopify://shop_images/Paul.jpg"
           }
         },
-        "expert_XTqewq": {
+        "expert_rqC8ij": {
           "type": "expert",
           "settings": {
             "title": "Mark Stevenson",
@@ -747,9 +780,9 @@
         }
       },
       "block_order": [
-        "expert_MgdjWB",
-        "expert_E6nFnc",
-        "expert_XTqewq"
+        "expert_87g94H",
+        "expert_gCQPYX",
+        "expert_rqC8ij"
       ],
       "name": "Expert gallery",
       "settings": {
@@ -1018,11 +1051,12 @@
     "chart_stat_section_CRHE8r",
     "subset_data_section_gNWE4a",
     "section_rich_text_tnPyLT",
+    "section_expert_gallery_Lwdb8r",
     "section_expert_gallery_7pdHTa",
     "section_expert_gallery_6zMhPf",
     "section_expert_gallery_mekLcD",
     "section_expert_gallery_pUq7tC",
-    "section_expert_gallery_Lwdb8r",
+    "section_expert_gallery_UhwDxM",
     "section_expert_gallery_hwY8HU",
     "section_expert_gallery_bPCUGk",
     "section_expert_gallery_6EWXFq",
