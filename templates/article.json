@@ -11,18 +11,6 @@
   "sections": {
     "main": {
       "type": "article",
-      "blocks": {
-        "related-products": {
-          "type": "related",
-          "settings": {
-            "title": "Related products",
-            "product_list": []
-          }
-        }
-      },
-      "block_order": [
-        "related-products"
-      ],
       "settings": {
         "show_image": true,
         "show_date": false,
