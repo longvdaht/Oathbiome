@@ -465,11 +465,19 @@
             "infor": "<p>President, Americas</p><p><br/></p>",
             "image": "shopify://shop_images/Rodrigo_Oliveira.png"
           }
+        },
+        "expert_9pCf6g": {
+          "type": "expert",
+          "settings": {
+            "title": "Rich text",
+            "infor": ""
+          }
         }
       },
       "block_order": [
         "expert_MgdjWB",
-        "expert_E6nFnc"
+        "expert_E6nFnc",
+        "expert_9pCf6g"
       ],
       "name": "Expert gallery",
       "settings": {
