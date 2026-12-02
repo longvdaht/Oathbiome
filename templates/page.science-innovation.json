@@ -454,7 +454,8 @@
           "type": "expert",
           "settings": {
             "title": "Steven Vandenabeele",
-            "infor": "<p>Chief Technology Officer</p><p>LinkedIn</p>"
+            "infor": "<p>Chief Technology Officer</p><p>LinkedIn</p>",
+            "image": "shopify://shop_images/Steven_Vandenabeele-2.png"
           }
         },
         "expert_Yarcei": {
