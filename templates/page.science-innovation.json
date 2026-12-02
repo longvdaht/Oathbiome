@@ -454,7 +454,7 @@
           "type": "expert",
           "settings": {
             "title": "Jens Hartmann",
-            "infor": "<p>Chief Executive Officer</p><p>https://www.linkedin.com/in/jens-hartmann-271a67/<br/></p>",
+            "infor": "<p>Chief Executive Officer</p><p><a href=\"https://www.linkedin.com/in/jens-hartmann-271a67/\" target=\"_blank\" title=\"https://www.linkedin.com/in/jens-hartmann-271a67/\">LinkedIn</a><br/></p>",
             "image": "shopify://shop_images/Jens_headshot_SQUARE.png"
           }
         },
@@ -462,7 +462,7 @@
           "type": "expert",
           "settings": {
             "title": "Rodrigo Oliveira",
-            "infor": "<p>President, Americas</p><p>LinkedIn<br/></p>",
+            "infor": "<p>President, Americas</p><p><a href=\"https://www.linkedin.com/in/rodrigo-ferreira-de-oliveira-236b03/\" target=\"_blank\" title=\"https://www.linkedin.com/in/rodrigo-ferreira-de-oliveira-236b03/\">LinkedIn<br/></a></p>",
             "image": "shopify://shop_images/Rodrigo_Oliveira.png"
           }
         },
@@ -495,7 +495,7 @@
           "type": "expert",
           "settings": {
             "title": "Steven Vandenabeele, PhD",
-            "infor": "<p>Chief Technology Officer</p><p>LinkedIn</p>",
+            "infor": "<p>Chief Technology Officer</p><p><a href=\"https://www.linkedin.com/in/vandenabeelesteven/\" target=\"_blank\" title=\"https://www.linkedin.com/in/vandenabeelesteven/\">LinkedIn</a></p>",
             "image": "shopify://shop_images/Steven_Vandenabeele-2.png"
           }
         },
